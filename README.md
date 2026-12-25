@@ -1,2 +1,0 @@
-# Pokemon
-Jestem pokemonem
